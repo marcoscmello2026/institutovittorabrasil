@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doar | Instituto Vittora Brasil</title>
+<meta name="description" content="Faça uma doação única ou mensal para o Instituto Vittora Brasil e ajude a manter ração, vacinas, castração e abrigo para cães e gatos resgatados.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script src="pixel.js"></script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1070161715972785&ev=PageView&noscript=1" alt=""></noscript>
+<header id="topo">
+<nav class="wrap">
+ <a class="marca" href="index.html"><img data-logo alt="">Instituto Vittora Brasil</a>
+ <button id="toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+ <ul id="menu">
+  <li><a href="index.html#historia">Nossa história</a></li>
+  <li><a href="index.html#atuacao">O que fazemos</a></li>
+  <li><a href="index.html#responsavel">Responsável</a></li>
+  <li><a href="index.html#guarda">Guarda responsável</a></li>
+  <li><a href="index.html#contato">Contato</a></li>
+  <li><a class="btn btn-nav" href="doacao.html">Doar</a></li>
+ </ul>
+</nav>
+</header>
+<main>
+
+<section class="topo-doacao">
+ <div class="wrap">
+  <div class="topo-grade">
+   <div>
+    <p class="selo">Doação</p>
+    <h1>Sua doação vira <em>ração, vacina</em> e um novo começo</h1>
+    <p>Cada animal que chega ao Instituto Vittora Brasil depende de gente como você. Escolha um valor, doe uma vez ou todos os meses — e ajude a manter o portão aberto para quem não tem para onde ir.</p>
+    <p class="confianca">🔒 Doação segura · 100% destinada ao cuidado dos animais</p>
+   </div>
+   <figure class="foto foto-doacao"><img src="guarda.jpg" width="1200" height="656" alt="Tutora abraçando seu cachorro vira-lata adotado, dentro de casa"><figcaption>Cada adoção começa com alguém que decidiu ajudar</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="bloco-doacao">
+ <div class="wrap">
+  <div class="cartao-doacao">
+   <div class="resumo-meta" data-meta>
+    <p class="selo">Campanha do mês</p>
+    <h2>Ajude a fechar a meta</h2>
+    <p class="meta-rotulo">Arrecadado neste mês</p>
+    <p class="meta-valor"><span data-meta-arrecadado>R$ 0</span> <small>de <span data-meta-total>R$ 15.000</span></small></p>
+    <div class="barra"><span data-barra></span></div>
+    <div class="detalhe-meta"><span><span data-meta-percent>0%</span> da meta</span><span>faltam <span data-meta-faltante>R$ 15.000</span></span></div>
+    <p>A meta cobre ração, vacinas, vermífugos, castrações e a manutenção do sítio. Quando ela fecha, o instituto consegue planejar o mês seguinte com tranquilidade.</p>
+    <ul class="lista-check">
+     <li>Cada compra é registrada e comprovada</li>
+     <li>Prestamos contas do que foi arrecadado</li>
+     <li>Nenhum valor sai do cuidado com os animais</li>
+    </ul>
+   </div>
+
+   <div class="form-doacao">
+    <h2>Escolha sua doação</h2>
+    <div class="abas" role="tablist" aria-label="Tipo de doação">
+     <button class="aba" role="tab" data-tipo="unico" aria-selected="true">Doação única</button>
+     <button class="aba" role="tab" data-tipo="mensal" aria-selected="false">Todo mês</button>
+    </div>
+    <div class="valores" role="group" aria-label="Escolha o valor da doação">
+     <button class="valor" data-valor="25" aria-pressed="false">R$ 25</button>
+     <button class="valor" data-valor="50" aria-pressed="true">R$ 50</button>
+     <button class="valor" data-valor="100" aria-pressed="false">R$ 100</button>
+     <button class="valor" data-valor="250" aria-pressed="false">R$ 250</button>
+    </div>
+    <button class="btn" id="btn-doar" type="button">Doar R$ 50</button>
+    <p class="nota" id="nota-doacao">Pagamento seguro pela Kiwify · cartão, PIX ou boleto.</p>
+
+    <div class="pix-discreto">
+     <p><strong>Prefere doar por PIX?</strong> Copie o código e informe o valor no seu banco.<br><span>Beneficiário: Marcos Cesar (Diretor) · <span class="agora">CNPJ 37.217.086/0001-19</span></span></p>
+     <button class="btn-pix" id="copiar-pix" type="button">Copiar código PIX</button>
+    </div>
+    <textarea id="pix-codigo" class="pix-codigo" rows="3" readonly hidden aria-label="Código PIX copia e cola"></textarea>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="faixa"><div class="wrap revela">
+ <h2>Para onde vai a sua doação</h2>
+ <p class="sub">São três frentes que não param nunca — e todas dependem de doação.</p>
+ <div class="grid">
+  <article class="card"><div class="icone">🍲</div><h3>Ração e água limpa</h3><p>Comida de qualidade e água fresca todos os dias para cães e gatos de todas as idades, incluindo os que precisam de alimentação especial.</p></article>
+  <article class="card"><div class="icone">🩺</div><h3>Vacinas, exames e castração</h3><p>Prevenção e tratamento veterinário, castração e recuperação pós-cirúrgica — o cuidado que evita mais abandono lá na frente.</p></article>
+  <article class="card"><div class="icone">🏡</div><h3>Abrigo e adoção</h3><p>Um lugar seguro, com sombra e espaço para correr, até chegar a família certa. Depois, acompanhamos a adaptação de perto.</p></article>
+ </div>
+</div></section>
+
+<section><div class="wrap revela transparencia">
+ <div><h2>Doação é confiança</h2>
+  <p>Por isso registramos cada entrada e cada gasto. Se você quiser saber exatamente onde o seu dinheiro foi aplicado, é só perguntar — respondemos com prazer.</p>
+  <ul class="lista-check">
+   <li>Comprovantes de compra de ração e medicamentos</li>
+   <li>Relatório de castrações e atendimentos</li>
+   <li>Contas do sítio: água, luz e manutenção</li>
+  </ul>
+  <p class="cta"><a class="btn" href="index.html#contato">Falar com o instituto</a></p>
+ </div>
+ <figure class="foto"><img src="historia.jpg" width="1400" height="787" alt="Entrada do Instituto Vittora Brasil, com o portão de madeira aberto para o sítio"><figcaption>O sítio que a sua doação mantém de pé</figcaption></figure>
+</div></section>
+
+<section class="faixa"><div class="wrap revela">
+ <h2>Não pode doar agora?</h2>
+ <p class="sub">Existem outras formas de ajudar que custam só tempo e vontade.</p>
+ <div class="grid">
+  <article class="card"><div class="icone">🤝</div><h3>Seja voluntário</h3><p>Ajude nos resgates, nos cuidados diários, nas feiras de adoção ou com o que você sabe fazer melhor.</p><p><a href="index.html#contato">Quero ser voluntário</a></p></article>
+  <article class="card"><div class="icone">🐶</div><h3>Adote um resgatado</h3><p>Adotar abre espaço para o próximo resgate. Cada adoção responsável salva duas vidas: a do animal e a do que vem depois.</p><p><a href="index.html#contato">Quero adotar</a></p></article>
+  <article class="card"><div class="icone">📣</div><h3>Compartilhe a causa</h3><p>Divulgar um animal, uma feira ou uma campanha não custa nada e alcança quem pode ajudar de verdade.</p><p><a href="index.html#contato">Divulgar o instituto</a></p></article>
+ </div>
+</div></section>
+
+</main>
+<footer><img data-logo alt=""><p><strong>Instituto Vittora Brasil</strong><br>Proteção animal com amor e responsabilidade.<br>© <span id="ano"></span></p></footer>
+<div id="aviso" role="status" hidden></div>
+
+<script src="comum.js"></script>
+<script src="doacao.js"></script>
+</body>
+</html>
